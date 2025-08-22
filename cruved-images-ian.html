@@ -1,0 +1,25 @@
+<!DOCTYPE html>
+<html>
+<head><title>curved images
+</title>    
+<script src="https://aframe.io/releases/1.3.0/aframe.min.js"></script>
+</head>
+<body>
+    <a-scene backgound="color:white">
+        <a-assets>
+            <img id="error" src="error.jpeg"> 
+            <img id="dog" src="dog-img-funny.jpeg">
+            <img id="windows"src="windowers.jpeg">
+            <img id="pika"src="funny.jpeg">
+            <img id="shadow"src="picture-five5.png">
+            <img id="keyboard"src="KEYBOARD.png">
+        </a-assets>
+        <a-curvedimage src="#windows" radius="5.7" theta-length="102"height="4" rotation="0 120 0"  ></a-curvedimage>
+        <a-curvedimage src="#pika" radius="5.7" theta-length="19"height="0.5" rotation="0 200 0" position="0.2 2 0"></a-curvedimage>
+        <a-curvedimage src="#dog" radius="5.7" theta-length="34"height="2.45" rotation="0 80 0" position="-0.111 2 0" ></a-curvedimage>
+        <a-curvedimage src="#error" radius="5.7" theta-length="40"height="2.45" rotation="0 -127 0" position="0.11 0 0" ></a-curvedimage>
+        <a-image src="#shadow" position=" 0 -5 0" rotation="-90 0 0" scale="9 9 9"></a-image>
+        <a-image src="keyboard" position="0 -0.3 -2 " rotation="-45 0 0 " scale="4 1.3 2"></a-image>
+    </a-scene>
+</body>
+</html>
